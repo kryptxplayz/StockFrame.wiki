@@ -1,0 +1,1 @@
+Generated from StockFrame's in-game guide; describes StockFrame 1.0.1. Like the rest of StockFrame, the guide is written with Claude's help. Spotted a mistake? [Report it on GitHub](https://github.com/kryptxplayz/StockFrame/issues).
