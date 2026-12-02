@@ -16,5 +16,6 @@
 **Links**
 
 * [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/stockframe)
+* [Roadmap: what's planned](https://github.com/kryptxplayz/StockFrame/blob/main/ROADMAP.md)
 * [Report a bug or suggest an idea](https://github.com/kryptxplayz/StockFrame/issues)
 * [Source code](https://github.com/kryptxplayz/StockFrame)
